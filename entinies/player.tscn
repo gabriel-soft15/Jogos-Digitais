@@ -121,6 +121,7 @@ position = Vector2(-1, 0)
 shape = SubResource("CapsuleShape2D_mry0b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2060494937]
+z_index = 1
 position = Vector2(-1, 1)
 sprite_frames = SubResource("SpriteFrames_tn54o")
 animation = &"walk"
@@ -128,5 +129,6 @@ autoplay = "idle"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=65964999]
 limit_left = 0
-limit_bottom = 200
+limit_top = -200
+limit_bottom = 250
 position_smoothing_enabled = true
